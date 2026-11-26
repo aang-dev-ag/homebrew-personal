@@ -1,8 +1,8 @@
 cask "tinycast" do
   # `version` and `sha256` are bumped automatically by the tinycast release workflow
   # (stable channel). Placeholder until the first stable release is cut.
-  version "0.12.11"
-  sha256 "1ebcd9f6ef8558f2e3ffcd01eb5840060ae2c95439d5476e8f932feb3a3b7d52"
+  version "0.16.0"
+  sha256 "d4fa5080f95d092ffc3149a7b0ceb50746fe192e99956cb753137d3c4e78ffcd"
 
   url "https://github.com/aang-dev-ag/tinycast/releases/download/v#{version}/Tinycast-#{version}.dmg"
   name "Tinycast"
