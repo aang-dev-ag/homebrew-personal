@@ -1,8 +1,8 @@
 cask "tinycast@beta" do
   # `version` and `sha256` are bumped automatically by the tinycast release workflow
   # (beta channel). Run one beta Release to populate these.
-  version "0.11.3-beta.98"
-  sha256 "632d8032fb9f1c12407e9d1d4bce8931616e7c6692cfa56b2ea0646000ed9783"
+  version "0.16.0-beta.14"
+  sha256 "4f8e2bec2ef189448fb448cd490e1abba1f0a7f35fd0ccbf8f20614081edc8e3"
 
   url "https://github.com/aang-dev-ag/tinycast/releases/download/v#{version}/Tinycast-#{version}.dmg"
   name "Tinycast Beta"
